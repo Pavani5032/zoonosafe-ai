@@ -1,0 +1,165 @@
+[
+  {
+    "id": "recipe_dog_chicken_rice",
+    "name": "Nourishing Chicken & Brown Rice Meal",
+    "suitable_species": "Dog",
+    "target_age": "Adult / Senior",
+    "target_size": "Medium to Large (10-35 kg)",
+    "ingredients": [
+      "500g Boneless Skinless Chicken Breast or Thighs (cooked)",
+      "2 cups Cooked Brown Rice (or Sweet Potato mash for grain allergies)",
+      "1/2 cup Steamed Chopped Carrots",
+      "1/2 cup Steamed Chopped Green Beans",
+      "1 tablespoon Fish Oil or Organic Coconut Oil",
+      "1/2 teaspoon Calcium Carbonate / Powdered Eggshells"
+    ],
+    "preparation_steps": [
+      "Boil or bake the boneless chicken until internal temperature reaches 165°F (74°C). Chop into bite-sized cubes.",
+      "Cook brown rice in plain water without added salt, butter, or spices.",
+      "Steam carrots and green beans until tender and easily mashable.",
+      "In a large bowl, combine chicken, rice, vegetables, fish oil, and calcium powder.",
+      "Mix thoroughly and allow the meal to cool completely to room temperature before serving."
+    ],
+    "serving_guidance": "Feed approximately 1.5 cups per 10 kg of body weight daily, split into 2 equal meals.",
+    "feeding_frequency": "2 meals per day (Morning and Evening)",
+    "storage_guidance": "Store in an airtight container in the refrigerator for up to 4 days, or freeze portions for up to 1 month.",
+    "ingredients_to_avoid": [
+      "Chocolate & Cocoa",
+      "Onions, Garlic, Leeks & Chives",
+      "Grapes & Raisins",
+      "Xylitol (Artificial Sweetener)",
+      "Macadamia Nuts",
+      "Cooked Poultry Bones",
+      "Avocado",
+      "Alcohol"
+    ],
+    "safety_warning": "CRITICAL NUTRITION WARNING: Long-term home-prepared feeding requires veterinary formulation to ensure complete vitamin & mineral balance (such as Calcium/Phosphorus ratio). Always consult a licensed veterinarian or veterinary nutritionist before switching permanently to a homemade diet."
+  },
+  {
+    "id": "recipe_dog_turkey_pumpkin",
+    "name": "Lean Turkey & Pumpkin Digestion Feast",
+    "suitable_species": "Dog",
+    "target_age": "Puppy / Adult",
+    "target_size": "All Sizes",
+    "ingredients": [
+      "450g Lean Ground Turkey (93% lean)",
+      "1 cup Plain Canned Pumpkin Puree (unspiced, 100% pure pumpkin)",
+      "1 cup Cooked Rolled Oats (or Quinoa)",
+      "1/2 cup Fresh Chopped Baby Spinach",
+      "1/2 teaspoon Bone Meal Powder"
+    ],
+    "preparation_steps": [
+      "Brown the ground turkey in a skillet over medium heat without adding oils or salt. Drain excess liquid.",
+      "Cook rolled oats in plain water until soft and gelatinous.",
+      "Stir fresh baby spinach into warm oatmeal during the final 2 minutes of cooking so it wilts gently.",
+      "Mix cooked turkey, spinach oatmeal, pumpkin puree, and bone meal powder in a large bowl.",
+      "Cool completely before serving to your dog."
+    ],
+    "serving_guidance": "1 cup for small dogs (5-10kg), 2 cups for medium dogs (10-25kg), 3.5 cups for large dogs (25kg+).",
+    "feeding_frequency": "2 meals per day",
+    "storage_guidance": "Refrigerate in a sealed container for up to 5 days.",
+    "ingredients_to_avoid": [
+      "Raw Pork",
+      "Onions & Garlic",
+      "Corn Cobs",
+      "Cooked Bones",
+      "Raw Dough / Yeast"
+    ],
+    "safety_warning": "CRITICAL NUTRITION WARNING: Pure pumpkin fiber aids digestion, but pumpkin pie mix with spices and Xylitol is deadly to dogs. Long-term homemade diets require veterinary nutritional balancing."
+  },
+  {
+    "id": "recipe_cat_salmon_mash",
+    "name": "Steamed Wild Salmon & Pumpkin Puree for Cats",
+    "suitable_species": "Cat",
+    "target_age": "Adult / Senior",
+    "target_size": "All Sizes (3-8 kg)",
+    "ingredients": [
+      "200g Fresh Wild Salmon Fillet (boneless, skinless)",
+      "2 tablespoons Plain Pumpkin Puree (fiber booster for hairballs)",
+      "1 tablespoon Salt-Free Bone Broth",
+      "1/4 teaspoon Taurine Supplement Powder (essential feline amino acid)"
+    ],
+    "preparation_steps": [
+      "Steam salmon fillet over boiling water for 8-10 minutes until flaky and cooked through.",
+      "Inspect fish meticulously with fingers to ensure zero tiny bones remain.",
+      "Flake salmon in a bowl and mash with pumpkin puree, bone broth, and taurine powder.",
+      "Allow to cool to room temperature before offering to your cat."
+    ],
+    "serving_guidance": "2-3 tablespoons as a delicious meal topper or high-protein snack.",
+    "feeding_frequency": "Once daily as a supplement or topper",
+    "storage_guidance": "Keep refrigerated in airtight glass container for up to 3 days.",
+    "ingredients_to_avoid": [
+      "Onions & Garlic",
+      "Milk, Cream & Cheese (Lactose Intolerance)",
+      "Canned Tuna in Human Oil",
+      "Raw Fish (Thiaminase destruction of Vitamin B1)",
+      "Chocolate & Caffeine"
+    ],
+    "safety_warning": "CRITICAL FELINE WARNING: Cats are obligate carnivores requiring mandatory Taurine. Taurine deficiency causes irreversible blindness and heart failure (HCM). Never feed cats a vegetarian diet."
+  },
+  {
+    "id": "recipe_rabbit_herbal_salad",
+    "name": "Fresh Meadow Garden Rabbit Salad",
+    "suitable_species": "Rabbit",
+    "target_age": "Adult (7+ months)",
+    "target_size": "All Rabbit Sizes",
+    "ingredients": [
+      "2 cups Fresh Romaine Lettuce (never Iceberg)",
+      "1/2 cup Fresh Cilantro Leaves & Stems",
+      "1/2 cup Fresh Parsley",
+      "1/4 cup Dandelion Greens (pesticide-free)",
+      "1 slice Fresh Apple or Carrot (as tiny treat accent)"
+    ],
+    "preparation_steps": [
+      "Wash all fresh greens thoroughly under cold running water to remove dirt and residue.",
+      "Tear greens into manageable bite-sized leaves.",
+      "Toss romaine, cilantro, parsley, and dandelion greens together in a rabbit bowl.",
+      "Top with a single thin slice of carrot or apple."
+    ],
+    "serving_guidance": "1 packed cup of fresh greens per 1 kg of rabbit body weight daily alongside unlimited Timothy Hay.",
+    "feeding_frequency": "Served fresh once daily in the evening",
+    "storage_guidance": "Store washed greens wrapped in paper towels in your refrigerator crisper drawer for up to 5 days.",
+    "ingredients_to_avoid": [
+      "Iceberg Lettuce (Contains harmful lactucarium)",
+      "Avocado",
+      "Fruit Seeds & Apple Pits (Cyanide risk)",
+      "Rhubarb",
+      "Potatoes, Tomatoes & Nightshades",
+      "Bread, Crackers & Human Carbohydrates"
+    ],
+    "safety_warning": "CRITICAL RABBIT WARNING: 85% of a rabbit's diet MUST consist of fresh Timothy Hay. Fresh greens are a supplement. Never feed iceberg lettuce, corn, or sugary treats."
+  },
+  {
+    "id": "recipe_bird_chop",
+    "name": "Vibrant Rainbow Avian Vegetable Chop",
+    "suitable_species": "Bird",
+    "target_age": "All Ages",
+    "target_size": "Parakeets, Cockatiels, Conures, Greys",
+    "ingredients": [
+      "1/2 cup Raw Finely Chopped Broccoli Florets",
+      "1/2 cup Finely Shredded Carrots",
+      "1/2 cup Cooked Quinoa (plain)",
+      "1/4 cup Chopped Kale or Spinach",
+      "1/4 cup Cooked Sweet Potato (cubed)",
+      "1 teaspoon Chia Seeds or Flaxseeds"
+    ],
+    "preparation_steps": [
+      "Pulse raw broccoli, carrots, and kale in a food processor until finely minced into bird-sized chop.",
+      "Cook quinoa and sweet potato in plain water until soft.",
+      "Combine minced raw veggies with warm quinoa, sweet potato, and chia seeds.",
+      "Serve room temperature in a clean ceramic bird dish."
+    ],
+    "serving_guidance": "1-2 tablespoons daily depending on bird size alongside quality bird pellets.",
+    "feeding_frequency": "Fresh morning meal daily (remove uneaten wet food after 4 hours)",
+    "storage_guidance": "Freeze individual portions in ice cube trays for up to 2 months.",
+    "ingredients_to_avoid": [
+      "Avocado (Persin toxin is rapidly fatal to birds)",
+      "Chocolate & Cocoa",
+      "Apple Seeds & Fruit Pits",
+      "Onions & Garlic",
+      "Alcohol & Caffeine",
+      "Salty or Sugary Foods"
+    ],
+    "safety_warning": "CRITICAL AVIAN WARNING: Avocado contains persin which causes sudden cardiac arrest in pet birds. Remove uneaten moist chop after 4 hours to prevent dangerous bacterial growth."
+  }
+]

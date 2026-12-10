@@ -1,0 +1,120 @@
+[
+  {
+    "breed_name": "Holland Lop",
+    "species": "Rabbit",
+    "group": "Lop Ear / Dwarf",
+    "family": "Leporidae",
+    "origin": "Netherlands",
+    "history": "Bred by Adriann de Cock in the Netherlands in 1949 by crossing French Lops with Netherland Dwarfs.",
+    "temperament": "Sweet, Friendly, Calm, Curious, Playful",
+    "size": "Small / Dwarf",
+    "weight": "1.4-1.8 kg",
+    "life_span": "7-12 Years",
+    "diet": "85% fresh Timothy Hay (unlimited), 10% fresh leafy greens (cilantro, romaine), 5% high-fiber pellets.",
+    "feeding_frequency": "Continuous Timothy Hay access 24/7",
+    "exercise": "High (at least 3-4 hours of free indoor exercise in rabbit-proofed area)",
+    "grooming": "Moderate (brush weekly, daily during seasonal shedding)",
+    "vaccination": "RHDV1 & RHDV2 (Rabbit Hemorrhagic Disease) + Myxomatosis vaccine",
+    "common_health_conditions": [
+      "Gastrointestinal Stasis (GI Stasis)",
+      "Dental Malocclusion & Molar Spurs",
+      "Ear Mites & Otitis Media",
+      "Flystrike (Myiasis)"
+    ],
+    "zoonotic_disease_risks": [
+      "Encephalitozoonosis (Encephalitozoon cuniculi)",
+      "Ringworm (Trichophyton mentagrophytes)",
+      "Pasteurellosis (Snuffles)",
+      "Salmonellosis"
+    ],
+    "care": "Timothy Hay must be available 24/7 to maintain intestinal peristalsis and wear down growing teeth. Never bathe rabbits in water; spot clean only.",
+    "image_url": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Dutch Rabbit",
+    "species": "Rabbit",
+    "group": "Fancy",
+    "family": "Leporidae",
+    "origin": "Netherlands / England",
+    "history": "One of the oldest domesticated rabbit breeds, recognized by iconic color-blocked blaze across face and white saddle.",
+    "temperament": "Gentle, Highly Trainable, Calm, Easygoing",
+    "size": "Medium",
+    "weight": "2-2.5 kg",
+    "life_span": "8-10 Years",
+    "diet": "Unlimited Timothy Hay, fresh herbs, fresh clean water bowl, limited plain pellets.",
+    "feeding_frequency": "Unlimited hay, twice daily fresh greens",
+    "exercise": "High (daily indoor hop time)",
+    "grooming": "Low (brush weekly)",
+    "vaccination": "RHDV2 and Myxomatosis core vaccines",
+    "common_health_conditions": [
+      "GI Stasis",
+      "Dental Overgrowth",
+      "Sore Hocks (Pododermatitis)"
+    ],
+    "zoonotic_disease_risks": [
+      "Encephalitozoon cuniculi",
+      "Ringworm",
+      "Cheyletiellosis (Walking Dandruff Mite)"
+    ],
+    "care": "Provide soft carpeted surfaces to prevent sore hocks on feet. Litter train easily using paper-based litter.",
+    "image_url": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Flemish Giant",
+    "species": "Rabbit",
+    "group": "Giant",
+    "family": "Leporidae",
+    "origin": "Flanders, Belgium",
+    "history": "Bred in 16th century Belgium, known as the Gentle Giant of the rabbit world.",
+    "temperament": "Docile, Calm, Friendly, Relaxed, Patient",
+    "size": "Very Large / Giant",
+    "weight": "6-10 kg",
+    "life_span": "8-10 Years",
+    "diet": "Massive quantities of Timothy Hay, large dark leafy greens, controlled pellets.",
+    "feeding_frequency": "Continuous access",
+    "exercise": "Moderate (needs large pen enclosure or free room roaming)",
+    "grooming": "Moderate (brush twice weekly)",
+    "vaccination": "RHDV1/2 and Myxomatosis",
+    "common_health_conditions": [
+      "Sore Hocks (Pododermatitis due to heavy weight)",
+      "Arthritis",
+      "Heart Disease",
+      "GI Stasis"
+    ],
+    "zoonotic_disease_risks": [
+      "Ringworm",
+      "Encephalitozoonosis",
+      "Pasteurellosis"
+    ],
+    "care": "Requires heavy padded bedding to cushion large joints and footpads. Cages/pens must be extra large.",
+    "image_url": "https://images.unsplash.com/photo-1559214369-a6b1d7919865?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Lionhead",
+    "species": "Rabbit",
+    "group": "Fancy / Mane",
+    "family": "Leporidae",
+    "origin": "Belgium",
+    "history": "Bred in Belgium by crossing Swiss Fox and Netherland Dwarf, named for distinct woolly mane surrounding head.",
+    "temperament": "Playful, Affectionate, Energetic, Friendly",
+    "size": "Small",
+    "weight": "1.3-1.7 kg",
+    "life_span": "7-10 Years",
+    "diet": "High fiber Timothy Hay diet, leafy greens, small pellet portion.",
+    "feeding_frequency": "Continuous hay access",
+    "exercise": "High (interactive tunnels and cardboard chew blocks)",
+    "grooming": "High (brush wool mane 2-3 times weekly to avoid ingesting fur woolblock)",
+    "vaccination": "RHDV2 and Myxomatosis",
+    "common_health_conditions": [
+      "Hairball Ingestion & GI Stasis",
+      "Dental Spurs",
+      "Eye Inflammation from wool hair"
+    ],
+    "zoonotic_disease_risks": [
+      "Encephalitozoon cuniculi",
+      "Ringworm"
+    ],
+    "care": "Combing the woolly head mane is essential to prevent hairball blockages. Provide willow sticks for chewing.",
+    "image_url": "https://images.unsplash.com/photo-1425082661705-1834bfd09dca?auto=format&fit=crop&q=80&w=600"
+  }
+]

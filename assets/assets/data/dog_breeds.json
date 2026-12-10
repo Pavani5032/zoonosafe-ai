@@ -1,0 +1,484 @@
+[
+  {
+    "breed_name": "Labrador Retriever",
+    "species": "Dog",
+    "group": "Sporting / Working",
+    "family": "Canidae",
+    "origin": "Newfoundland, Canada",
+    "history": "Originally bred as water dogs to retrieve waterfowl and assist fishermen with pulling nets in Newfoundland.",
+    "temperament": "Outgoing, Friendly, Gentle, Intelligent, Devoted",
+    "size": "Large",
+    "weight": "25-36 kg",
+    "life_span": "10-12 Years",
+    "diet": "High-protein commercial kibble or balanced home-prepared meat diet with controlled calories.",
+    "feeding_frequency": "2 meals per day (use slow-feeder bowls)",
+    "exercise": "High (at least 60-90 minutes daily active exercise, fetch, swimming)",
+    "grooming": "Moderate (brush weekly, daily during seasonal coat blowout)",
+    "vaccination": "Core vaccines (Rabies, DHPP) plus Non-Core Leptospirosis & Kennel Cough",
+    "common_health_conditions": [
+      "Hip and Elbow Dysplasia",
+      "Obesity",
+      "Progressive Retinal Atrophy",
+      "Exercise-Induced Collapse (EIC)",
+      "Otitis Externa (Ear Infections)"
+    ],
+    "zoonotic_disease_risks": [
+      "Leptospirosis (via contaminated water exposure during swimming)",
+      "Rabies",
+      "Campylobacteriosis",
+      "Salmonellosis"
+    ],
+    "care": "Provide abundant physical and mental exercise. Ensure regular ear cleaning after swimming to prevent bacterial infections. Maintain strict portion control to avoid rapid weight gain.",
+    "image_url": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Golden Retriever",
+    "species": "Dog",
+    "group": "Sporting",
+    "family": "Canidae",
+    "origin": "Scotland, United Kingdom",
+    "history": "Bred by Lord Tweedmouth in the mid-19th century to retrieve game birds from both water and land.",
+    "temperament": "Intelligent, Friendly, Trustworthy, Eager-to-please",
+    "size": "Large",
+    "weight": "25-34 kg",
+    "life_span": "10-12 Years",
+    "diet": "Balanced kibble with EPA/DHA omega-3 fatty acids for skin and coat barrier.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "High (60+ minutes of running, games, or field agility)",
+    "grooming": "High (brush 2-3 times weekly to prevent matting of long golden feathers)",
+    "vaccination": "Rabies, DHPP, Leptospirosis, Lyme Disease (if in endemic areas)",
+    "common_health_conditions": [
+      "Hip and Elbow Dysplasia",
+      "Subaortic Stenosis (Heart Condition)",
+      "Atopic Dermatitis & Allergies",
+      "Cancer (Lymphoma/Hemangiosarcoma)"
+    ],
+    "zoonotic_disease_risks": [
+      "Ringworm (Dermatophytosis)",
+      "Leptospirosis",
+      "Giardiasis"
+    ],
+    "care": "Brushing dense double coat regularly is essential. Provide retrieving activities and mental challenges. Monitor skin for hot spots during humid weather.",
+    "image_url": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "German Shepherd",
+    "species": "Dog",
+    "group": "Herding / Working",
+    "family": "Canidae",
+    "origin": "Germany",
+    "history": "Developed by Max von Stephanitz in 1899 for herding and guarding sheep, now famous for police, military, and service work.",
+    "temperament": "Courageous, Intelligent, Loyal, Alert, Confident",
+    "size": "Large",
+    "weight": "30-40 kg",
+    "life_span": "9-13 Years",
+    "diet": "High-protein large-breed formula enriched with glucosamine and chondroitin.",
+    "feeding_frequency": "2 meals per day (avoid heavy activity immediately after feeding to prevent bloat)",
+    "exercise": "Very High (90+ minutes daily vigorous physical work and obedience exercises)",
+    "grooming": "Moderate to High (daily brushing during heavy shedding seasons)",
+    "vaccination": "Core Rabies, DHPP, Leptospirosis, Rabies boosters as required",
+    "common_health_conditions": [
+      "Hip Dysplasia",
+      "Gastric Dilatation-Volvulus (Bloat)",
+      "Degenerative Myelopathy",
+      "Exocrine Pancreatic Insufficiency (EPI)"
+    ],
+    "zoonotic_disease_risks": [
+      "Leptospirosis",
+      "Brucellosis",
+      "Rabies"
+    ],
+    "care": "Requires structured social training from early puppyhood. Provide advanced task-based training to satisfy high intelligence. Avoid extreme stair jumping when young.",
+    "image_url": "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Beagle",
+    "species": "Dog",
+    "group": "Hound",
+    "family": "Canidae",
+    "origin": "Great Britain",
+    "history": "Developed primarily for tracking hare and rabbit by scent, dating back to 16th century England.",
+    "temperament": "Gentle, Curious, Amiable, Determined, Friendly",
+    "size": "Medium",
+    "weight": "9-11 kg",
+    "life_span": "12-15 Years",
+    "diet": "Strictly measured portion-controlled diet due to strong tendency toward overeating.",
+    "feeding_frequency": "2 meals per day (no open feeding)",
+    "exercise": "Moderate to High (45-60 minutes daily walk with scent games)",
+    "grooming": "Low (weekly brush with rubber curry brush)",
+    "vaccination": "Rabies, DHPP, Kennel Cough, Leptospirosis",
+    "common_health_conditions": [
+      "Obesity",
+      "Otitis Externa (Pendulous Ear Infections)",
+      "Epilepsy",
+      "Hypothyroidism"
+    ],
+    "zoonotic_disease_risks": [
+      "Toxocariasis (Roundworm infection from soil)",
+      "Leptospirosis",
+      "Ancylostomiasis (Hookworms)"
+    ],
+    "care": "Always keep on a secure leash when outdoors; their scent drive will make them wander off. Clean floppy ears weekly to prevent moisture and wax accumulation.",
+    "image_url": "https://images.unsplash.com/photo-1505628346881-b72b27e84530?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Pug",
+    "species": "Dog",
+    "group": "Toy",
+    "family": "Canidae",
+    "origin": "China",
+    "history": "Bred as lapdogs for Chinese emperors during the Song Dynasty, later popularized by European royalty.",
+    "temperament": "Charming, Mischievous, Loving, Playful, Docile",
+    "size": "Small",
+    "weight": "6-8 kg",
+    "life_span": "12-15 Years",
+    "diet": "Calorie-controlled small breed kibble to protect short joints from excess weight.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "Low to Moderate (20-30 minutes calm walks in cool weather)",
+    "grooming": "Moderate (daily cleaning of facial skin folds with pet wipes)",
+    "vaccination": "Rabies, DHPP, Kennel Cough",
+    "common_health_conditions": [
+      "Brachycephalic Obstructive Airway Syndrome (BOAS)",
+      "Pug Dog Encephalitis (PDE)",
+      "Corneal Ulcers",
+      "Skin Fold Dermatitis"
+    ],
+    "zoonotic_disease_risks": [
+      "Staphylococcus skin infections",
+      "Salmonellosis",
+      "Rabies"
+    ],
+    "care": "Never exercise in hot or humid environments due to severe risk of heat stroke. Clean facial wrinkles daily to prevent fungal or bacterial dermatitis.",
+    "image_url": "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Rottweiler",
+    "species": "Dog",
+    "group": "Working",
+    "family": "Canidae",
+    "origin": "Germany",
+    "history": "Descended from Roman cattle-driving dogs, named after the German town of Rottweil where they drove livestock to market.",
+    "temperament": "Loyal, Confident, Protective, Calm, Courageous",
+    "size": "Large",
+    "weight": "35-60 kg",
+    "life_span": "8-10 Years",
+    "diet": "High-protein working-breed formula with taurine for cardiac support.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "High (60-90 minutes daily structured exercise and physical activity)",
+    "grooming": "Low (brush weekly with coarse bristled brush)",
+    "vaccination": "Rabies, DHPP, Leptospirosis, Parvovirus (crucial early boosters)",
+    "common_health_conditions": [
+      "Subaortic Stenosis (SAS)",
+      "Hip and Elbow Dysplasia",
+      "Osteosarcoma",
+      "Entropion (Eyelid roll)"
+    ],
+    "zoonotic_disease_risks": [
+      "Rabies",
+      "Leptospirosis",
+      "Campylobacteriosis"
+    ],
+    "care": "Early socialization and structured obedience training are mandatory. Provide firm, gentle leadership. Schedule annual cardiac checkups.",
+    "image_url": "https://images.unsplash.com/photo-1567752881298-894bb81f9379?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Siberian Husky",
+    "species": "Dog",
+    "group": "Working",
+    "family": "Canidae",
+    "origin": "Siberia, Russia",
+    "history": "Bred by the Chukchi people of northeastern Asia as endurance sled-pullers and family companions.",
+    "temperament": "Outgoing, Friendly, Energetic, Independent, Mischievous",
+    "size": "Medium to Large",
+    "weight": "16-27 kg",
+    "life_span": "12-15 Years",
+    "diet": "High-protein, high-fat performance diet suited for high metabolic burn rates.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "Very High (90+ minutes daily high-speed running, jogging, or sled games)",
+    "grooming": "High (brush daily; double coat blows twice a year requiring thorough deshedding)",
+    "vaccination": "Rabies, DHPP, Kennel Cough, Leptospirosis",
+    "common_health_conditions": [
+      "Juvenile Cataracts",
+      "Progressive Retinal Atrophy (PRA)",
+      "Zinc-Responsive Dermatosis",
+      "Hip Dysplasia"
+    ],
+    "zoonotic_disease_risks": [
+      "Rabies",
+      "Leptospirosis",
+      "Giardiasis"
+    ],
+    "care": "Yards must have high, subterranean-reinforced fences; Huskies are accomplished escape artists. Provide air-conditioned shelter during hot summer months.",
+    "image_url": "https://images.unsplash.com/photo-1531804055935-76f44d7c3621?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Boxer",
+    "species": "Dog",
+    "group": "Working",
+    "family": "Canidae",
+    "origin": "Germany",
+    "history": "Developed in late 19th century Germany from the Bullenbeisser (bull-biter) and English Bulldog for hunting and bull-baiting.",
+    "temperament": "Playful, Devoted, Energetic, Intelligent, Friendly",
+    "size": "Large",
+    "weight": "25-32 kg",
+    "life_span": "10-12 Years",
+    "diet": "High-protein kibble enriched with taurine, L-carnitine, and omega fatty acids for cardiac and muscle care.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "High (60-80 minutes active play, running, fetch)",
+    "grooming": "Low (brush weekly with rubber mitt)",
+    "vaccination": "Rabies, DHPP, Leptospirosis, Kennel Cough",
+    "common_health_conditions": [
+      "Boxer Cardiomyopathy (ARVC)",
+      "Mast Cell Tumors & Cancers",
+      "Hip Dysplasia",
+      "Hypothyroidism"
+    ],
+    "zoonotic_disease_risks": [
+      "Rabies",
+      "Leptospirosis",
+      "Ringworm"
+    ],
+    "care": "Boxers are energetic jump-loving companions; provide early boundary training. Avoid strenuous activity during peak midday heat.",
+    "image_url": "https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Dachshund",
+    "species": "Dog",
+    "group": "Hound",
+    "family": "Canidae",
+    "origin": "Germany",
+    "history": "Bred in 15th-century Germany to dig into badger dens, scent tracking underground.",
+    "temperament": "Clever, Stubborn, Devoted, Lively, Courageous",
+    "size": "Small",
+    "weight": "5-12 kg (Standard / Miniature)",
+    "life_span": "12-16 Years",
+    "diet": "Calorie-controlled nutrient-dense kibble to protect long spine from carrying excess weight.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "Moderate (30-45 minutes daily walks on flat ground)",
+    "grooming": "Low for Smooth coat, Moderate for Longhaired and Wirehaired varieties",
+    "vaccination": "Rabies, DHPP, Leptospirosis",
+    "common_health_conditions": [
+      "Intervertebral Disc Disease (IVDD)",
+      "Obesity",
+      "Patellar Luxation",
+      "Cataracts"
+    ],
+    "zoonotic_disease_risks": [
+      "Roundworms & Hookworms",
+      "Leptospirosis",
+      "Rabies"
+    ],
+    "care": "Use pet ramps near sofas and beds; strictly prohibit jumping off furniture to safeguard fragile spine from herniated discs.",
+    "image_url": "https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Shih Tzu",
+    "species": "Dog",
+    "group": "Toy",
+    "family": "Canidae",
+    "origin": "Tibet / China",
+    "history": "Cherished by Ming Dynasty emperors as prized royal lapdogs, nicknamed the Lion Dog.",
+    "temperament": "Affectionate, Playful, Outgoing, Sweet-natured",
+    "size": "Small",
+    "weight": "4-7.5 kg",
+    "life_span": "10-18 Years",
+    "diet": "Small kibble formulated for dental plaque control and sensitive stomachs.",
+    "feeding_frequency": "2-3 small meals per day",
+    "exercise": "Low to Moderate (20-30 minutes easy walks)",
+    "grooming": "High (daily combing if kept in full show coat, or trim every 6 weeks for puppy cut)",
+    "vaccination": "Rabies, DHPP, Kennel Cough",
+    "common_health_conditions": [
+      "Brachycephalic Syndrome",
+      "Proptosis & Eye Ulcers",
+      "Dental Disease",
+      "Patellar Luxation"
+    ],
+    "zoonotic_disease_risks": [
+      "Periodontal Bacterial Infections",
+      "Ringworm",
+      "Rabies"
+    ],
+    "care": "Wipe eyes daily to remove tear secretions. Keep hair tied up out of eyes or trimmed neatly. Ensure indoor cooling in hot weather.",
+    "image_url": "https://images.unsplash.com/photo-1583511655826-05700d52f4d9?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Doberman Pinscher",
+    "species": "Dog",
+    "group": "Working",
+    "family": "Canidae",
+    "origin": "Germany",
+    "history": "Created by Karl Friedrich Louis Dobermann in 1890 as a loyal personal protection dog for tax collection routes.",
+    "temperament": "Alert, Fearless, Intelligent, Loyal, Obedient",
+    "size": "Large",
+    "weight": "32-45 kg",
+    "life_span": "10-12 Years",
+    "diet": "High-protein active working diet with taurine and L-carnitine for dilated cardiomyopathy protection.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "High (60-90 minutes of running, agility, or working trials)",
+    "grooming": "Low (brush weekly with short bristled brush)",
+    "vaccination": "Rabies, DHPP, Leptospirosis, Kennel Cough",
+    "common_health_conditions": [
+      "Dilated Cardiomyopathy (DCM)",
+      "Von Willebrand's Disease (Bleeding disorder)",
+      "Wobbler Syndrome (Cervical Vertebral Instability)",
+      "Bloat (GDV)"
+    ],
+    "zoonotic_disease_risks": [
+      "Rabies",
+      "Leptospirosis",
+      "Campylobacteriosis"
+    ],
+    "care": "Thrives on close human companion contact. Requires continuous mental stimulation and consistent positive obedience training. Provide warm coat protection in cold winter climates.",
+    "image_url": "https://images.unsplash.com/photo-1605725657590-b2ec893081e7?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Great Dane",
+    "species": "Dog",
+    "group": "Working",
+    "family": "Canidae",
+    "origin": "Germany",
+    "history": "Bred by German nobility in the 16th century to hunt wild boar and guard estates.",
+    "temperament": "Friendly, Patient, Dependable, Gentle Giant",
+    "size": "Giant",
+    "weight": "50-90 kg",
+    "life_span": "7-10 Years",
+    "diet": "Giant-breed puppy/adult formula specifically controlled in calcium and phosphorus to prevent fast bone growth deformities.",
+    "feeding_frequency": "2-3 meals per day (never feed right before or after heavy exercise)",
+    "exercise": "Moderate (45-60 minutes daily structured walking)",
+    "grooming": "Low (brush weekly)",
+    "vaccination": "Rabies, DHPP, Leptospirosis",
+    "common_health_conditions": [
+      "Gastric Dilatation-Volvulus (Bloat)",
+      "Dilated Cardiomyopathy",
+      "Hip Dysplasia",
+      "Osteosarcoma"
+    ],
+    "zoonotic_disease_risks": [
+      "Leptospirosis",
+      "Rabies",
+      "Salmonellosis"
+    ],
+    "care": "Ensure orthopedic bedding to protect huge weight joints from calluses. Consider preventive gastropexy surgery to avoid fatal bloat torsion.",
+    "image_url": "https://images.unsplash.com/photo-1541364983171-a8ba01e95cfc?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "French Bulldog",
+    "species": "Dog",
+    "group": "Non-Sporting",
+    "family": "Canidae",
+    "origin": "France / England",
+    "history": "Created in 19th-century England as a miniature bulldog, then popularized by lace-makers who moved to France.",
+    "temperament": "Affectionate, Easygoing, Patient, Sociable, Quiet",
+    "size": "Small",
+    "weight": "8-14 kg",
+    "life_span": "10-14 Years",
+    "diet": "Digestible limited-ingredient kibble formulated to reduce gastrointestinal flatulence and skin allergies.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "Low to Moderate (20-30 minutes easy walks)",
+    "grooming": "Moderate (wipe facial skin folds daily with pet wipes)",
+    "vaccination": "Rabies, DHPP, Kennel Cough",
+    "common_health_conditions": [
+      "Brachycephalic Airway Syndrome",
+      "Intervertebral Disc Disease (IVDD)",
+      "Skin Fold Dermatitis",
+      "Allergic Inhalant Dermatitis"
+    ],
+    "zoonotic_disease_risks": [
+      "Staphylococcal pyoderma",
+      "Rabies",
+      "Giardiasis"
+    ],
+    "care": "Avoid high heat and heavy exercise. Use a harness instead of a neck collar to protect windpipe. Clean skin folds daily.",
+    "image_url": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Poodle",
+    "species": "Dog",
+    "group": "Non-Sporting / Toy",
+    "family": "Canidae",
+    "origin": "Germany / France",
+    "history": "Originally bred in Germany as water retrievers (Pudelhund), refined in France into Standard, Miniature, and Toy varieties.",
+    "temperament": "Active, Proud, Highly Intelligent, Trainable",
+    "size": "Medium / Small / Toy",
+    "weight": "20-32 kg (Standard), 4-8 kg (Mini), 2-4 kg (Toy)",
+    "life_span": "12-15 Years",
+    "diet": "Formula high in sulfur amino acids for wool coat growth and lutein for vision support.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "High (45-60 minutes active retrieval games and mental agility)",
+    "grooming": "Very High (professional clip every 4-6 weeks; daily combing to avoid matting)",
+    "vaccination": "Rabies, DHPP, Leptospirosis, Kennel Cough",
+    "common_health_conditions": [
+      "Progressive Retinal Atrophy (PRA)",
+      "Sebaceous Adenitis",
+      "Patellar Luxation",
+      "Addison's Disease"
+    ],
+    "zoonotic_disease_risks": [
+      "Rabies",
+      "Leptospirosis",
+      "Campylobacteriosis"
+    ],
+    "care": "Poodles are exceptionally bright and require puzzle challenges. Regular ear plucking and cleaning are necessary to prevent otitis media.",
+    "image_url": "https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Yorkshire Terrier",
+    "species": "Dog",
+    "group": "Toy",
+    "family": "Canidae",
+    "origin": "Yorkshire, England",
+    "history": "Bred by Scottish weavers who migrated to Yorkshire to catch rats in textile mills and coal mines.",
+    "temperament": "Bold, Confident, Intelligent, Feisty, Affectionate",
+    "size": "Toy",
+    "weight": "2-3.5 kg",
+    "life_span": "13-16 Years",
+    "diet": "Nutrient-dense toy breed kibble with calcium chelators for dental tartar reduction.",
+    "feeding_frequency": "3 small meals per day (avoids hypoglycemia in puppies)",
+    "exercise": "Low to Moderate (20-30 minutes easy walks)",
+    "grooming": "High (daily brushing of fine silky coat; topknot tie to keep hair out of eyes)",
+    "vaccination": "Rabies, DHPP, Kennel Cough",
+    "common_health_conditions": [
+      "Periodontal Dental Disease",
+      "Patellar Luxation",
+      "Tracheal Collapse",
+      "Portosystemic Shunt"
+    ],
+    "zoonotic_disease_risks": [
+      "Dental Oral Bacteria",
+      "Rabies",
+      "Ringworm"
+    ],
+    "care": "Brush teeth daily due to extreme dental overcrowding. Use chest harness to prevent neck injury from tracheal collapse.",
+    "image_url": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Cavalier King Charles Spaniel",
+    "species": "Dog",
+    "group": "Toy",
+    "family": "Canidae",
+    "origin": "United Kingdom",
+    "history": "Favored by King Charles II of Great Britain in the 17th century as comforting lapdogs and hand warmers.",
+    "temperament": "Gentle, Affectionate, Graceful, Playful, Social",
+    "size": "Small",
+    "weight": "6-8 kg",
+    "life_span": "10-14 Years",
+    "diet": "Heart-support formula enriched with taurine, L-carnitine, and restricted sodium.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "Moderate (30-45 minutes gentle daily walk)",
+    "grooming": "Moderate (brush silky ears and leg featherings 2-3 times weekly)",
+    "vaccination": "Rabies, DHPP, Leptospirosis",
+    "common_health_conditions": [
+      "Mitral Valve Disease (MVD)",
+      "Syringomyelia (SM)",
+      "Keratoconjunctivitis Sicca (Dry Eye)",
+      "Episodic Falling Syndrome"
+    ],
+    "zoonotic_disease_risks": [
+      "Ringworm",
+      "Rabies",
+      "Campylobacteriosis"
+    ],
+    "care": "Schedule biannual cardiac veterinary checks. Brush soft ears and chest feathers regularly to avoid painful knots.",
+    "image_url": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&q=80&w=600"
+  }
+]

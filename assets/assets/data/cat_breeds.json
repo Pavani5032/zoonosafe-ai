@@ -1,0 +1,210 @@
+[
+  {
+    "breed_name": "Persian",
+    "species": "Cat",
+    "group": "Longhair",
+    "family": "Felidae",
+    "origin": "Iran (Persia)",
+    "history": "Brought to Europe by Italian nobleman Pietro Della Valle in 1620, famous for flat facial features and luxurious long coat.",
+    "temperament": "Sweet, Quiet, Gentle, Calm, Laid-back",
+    "size": "Medium",
+    "weight": "3.5-6 kg",
+    "life_span": "12-17 Years",
+    "diet": "Almond-shaped kibble designed for sublingual pick-up, enriched with hairball control fiber and skin barrier nutrients.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "Low (gentle indoor play with feather wands)",
+    "grooming": "Very High (daily combing mandatory to avoid severe matting and hairball impactions)",
+    "vaccination": "Core Rabies, FVRCP (Feline Viral Rhinotracheitis, Calicivirus, Panleukopenia)",
+    "common_health_conditions": [
+      "Polycystic Kidney Disease (PKD)",
+      "Brachycephalic Airway Syndrome",
+      "Epiphora (Excessive Eye Tearing)",
+      "Hairballs & Intestinal Obstruction"
+    ],
+    "zoonotic_disease_risks": [
+      "Toxoplasmosis (via oocysts shed in feces)",
+      "Cat Scratch Disease (Bartonellosis)",
+      "Ringworm (Dermatophytosis)"
+    ],
+    "care": "Brush dense coat daily. Wipe facial tear stains daily with sterile damp pads. Keep strictly indoors to safeguard sensitive airways and eyes.",
+    "image_url": "https://images.unsplash.com/photo-1618826411640-d6df44dd3f7a?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Siamese",
+    "species": "Cat",
+    "group": "Shorthair / Asian",
+    "family": "Felidae",
+    "origin": "Thailand (Siam)",
+    "history": "Sacred temple cats of ancient Siam, presented to royal ambassadors in the late 19th century.",
+    "temperament": "Vocal, Affectionate, Social, Demanding, Intelligent",
+    "size": "Medium",
+    "weight": "3-5 kg",
+    "life_span": "15-20 Years",
+    "diet": "High-protein slender muscle formula tailored for narrow jaws.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "High (climbing trees, puzzle toys, interactive hunting games)",
+    "grooming": "Low (brush weekly with fine rubber brush)",
+    "vaccination": "Core Rabies, FVRCP, FeLV (Feline Leukemia Virus if roaming)",
+    "common_health_conditions": [
+      "Systemic Amyloidosis",
+      "Feline Asthma & Bronchitis",
+      "Progressive Retinal Atrophy",
+      "Early Gingivitis & Periodontal Decay"
+    ],
+    "zoonotic_disease_risks": [
+      "Cat Scratch Disease (Bartonellosis)",
+      "Toxoplasmosis",
+      "Salmonellosis"
+    ],
+    "care": "Provide constant social interaction; Siamese can suffer separation anxiety if left alone. Brush teeth twice a week.",
+    "image_url": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Maine Coon",
+    "species": "Cat",
+    "group": "Semi-Longhair",
+    "family": "Felidae",
+    "origin": "Maine, United States",
+    "history": "Official state cat of Maine, developed naturally in North America as rugged farm mousers with water-resistant coats.",
+    "temperament": "Friendly, Gentle Giant, Intelligent, Playful, Dog-like",
+    "size": "Very Large",
+    "weight": "5.5-10 kg",
+    "life_span": "12-15 Years",
+    "diet": "Large cube-shaped kibble rich in glucosamine for joint weight support.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "Moderate (interactive games, water play, fetch)",
+    "grooming": "High (brush dense water-repellent coat 2-3 times weekly)",
+    "vaccination": "Core Rabies, FVRCP",
+    "common_health_conditions": [
+      "Hypertrophic Cardiomyopathy (HCM)",
+      "Hip Dysplasia",
+      "Spinal Muscular Atrophy (SMA)",
+      "Polycystic Kidney Disease"
+    ],
+    "zoonotic_disease_risks": [
+      "Toxoplasmosis",
+      "Cat Scratch Fever",
+      "Campylobacteriosis"
+    ],
+    "care": "Provide sturdy climbing trees able to hold heavy weight. Schedule annual cardiac screening for HCM.",
+    "image_url": "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Bengal",
+    "species": "Cat",
+    "group": "Shorthair / Hybrid",
+    "family": "Felidae",
+    "origin": "United States",
+    "history": "Created by crossing domestic cats with the Asian Leopard Cat (Prionailurus bengalensis) in 1963.",
+    "temperament": "Highly Active, Athletic, Curious, Inquisitive, Vocal",
+    "size": "Medium to Large",
+    "weight": "4-7 kg",
+    "life_span": "12-16 Years",
+    "diet": "High protein (38%+) and fat tailored for active wild metabolic burning.",
+    "feeding_frequency": "2-3 meals per day",
+    "exercise": "Very High (cat exercise wheels, running water play, puzzle toys)",
+    "grooming": "Low (brush coat weekly)",
+    "vaccination": "Core Rabies, FVRCP",
+    "common_health_conditions": [
+      "Progressive Retinal Atrophy (PRA-b)",
+      "Hypertrophic Cardiomyopathy (HCM)",
+      "Pyruvate Kinase Deficiency",
+      "Patellar Luxation"
+    ],
+    "zoonotic_disease_risks": [
+      "Toxoplasmosis",
+      "Giardiasis",
+      "Cat Scratch Disease"
+    ],
+    "care": "Install cat exercise wheels and tall climbing perches. Ensure heavy water bowls as Bengals love splashing water.",
+    "image_url": "https://images.unsplash.com/photo-1574158622643-69d34d72650a?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Ragdoll",
+    "species": "Cat",
+    "group": "Longhair",
+    "family": "Felidae",
+    "origin": "California, United States",
+    "history": "Developed by Ann Baker in the 1960s, known for going limp in arms when picked up.",
+    "temperament": "Placid, Loving, Extremely Docile, Gentle, Quiet",
+    "size": "Large",
+    "weight": "5-9 kg",
+    "life_span": "12-15 Years",
+    "diet": "Balanced longhair formula rich in omega-3/6 fatty acids.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "Low to Moderate (interactive ground toys, gentle feather wand chasing)",
+    "grooming": "High (brush plush coat 2-3 times weekly)",
+    "vaccination": "Core Rabies, FVRCP",
+    "common_health_conditions": [
+      "Hypertrophic Cardiomyopathy (HCM)",
+      "Feline Lower Urinary Tract Disease (FLUTD)",
+      "Obesity",
+      "Hairballs"
+    ],
+    "zoonotic_disease_risks": [
+      "Toxoplasmosis",
+      "Cat Scratch Disease"
+    ],
+    "care": "Keep strictly indoors as their docile nature leaves them defenseless outside. Check rear fur for cleanliness after litter box use.",
+    "image_url": "https://images.unsplash.com/photo-1513360309081-36f5e878fc9e?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "British Shorthair",
+    "species": "Cat",
+    "group": "Shorthair",
+    "family": "Felidae",
+    "origin": "United Kingdom",
+    "history": "Descended from Roman domestic cats introduced to Britain, renowned for plush teddy-bear appearance.",
+    "temperament": "Calm, Easygoing, Loyal, Independent, Quiet",
+    "size": "Medium to Large",
+    "weight": "4-8 kg",
+    "life_span": "12-17 Years",
+    "diet": "Calorie-conscious kibble with L-carnitine to prevent adult weight gain.",
+    "feeding_frequency": "2 meals per day",
+    "exercise": "Moderate (daily short structured play sessions)",
+    "grooming": "Low to Moderate (comb plush double coat weekly)",
+    "vaccination": "Core Rabies, FVRCP",
+    "common_health_conditions": [
+      "Hypertrophic Cardiomyopathy (HCM)",
+      "Polycystic Kidney Disease (PKD)",
+      "Obesity",
+      "Gingivitis"
+    ],
+    "zoonotic_disease_risks": [
+      "Toxoplasmosis",
+      "Bartonellosis"
+    ],
+    "care": "Control food portions tightly to avoid obesity. Provide cozy resting beds and regular gentle laser play.",
+    "image_url": "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Sphynx",
+    "species": "Cat",
+    "group": "Hairless",
+    "family": "Felidae",
+    "origin": "Toronto, Canada",
+    "history": "Originated from a natural genetic mutation in 1966 in Toronto resulting in hairlessness.",
+    "temperament": "Extremely Affectionate, Energetic, Inquisitive, Friendly",
+    "size": "Medium",
+    "weight": "3-5 kg",
+    "life_span": "12-15 Years",
+    "diet": "High-calorie, high-fat food to fuel fast thermogenic body temperature maintenance.",
+    "feeding_frequency": "2-3 meals per day",
+    "exercise": "High (climbing, active games, human lap snuggling)",
+    "grooming": "Very High (weekly warm sponge bath to remove skin oils; clean ear wax weekly)",
+    "vaccination": "Core Rabies, FVRCP",
+    "common_health_conditions": [
+      "Hypertrophic Cardiomyopathy (HCM)",
+      "Urticaria Pigmentosa (Skin Condition)",
+      "Ear Wax Accumulation",
+      "Hypothermia & Sunburn"
+    ],
+    "zoonotic_disease_risks": [
+      "Malassezia Fungal Infections",
+      "Toxoplasmosis",
+      "Staphylococcal pyoderma"
+    ],
+    "care": "Bathe weekly with pet shampoo to clear excess oils. Dress in warm fleece cat sweaters during winter months.",
+    "image_url": "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&fit=crop&q=80&w=600"
+  }
+]

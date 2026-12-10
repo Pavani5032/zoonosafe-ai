@@ -1,0 +1,121 @@
+[
+  {
+    "breed_name": "Budgerigar",
+    "species": "Bird",
+    "group": "Parakeet",
+    "family": "Psittaculidae",
+    "origin": "Australia",
+    "history": "Native to arid inland Australia, brought to Europe by John Gould in 1840, quickly becoming one of the world's most popular pet birds.",
+    "temperament": "Playful, Social, Vocal, Cheerful, Gentle",
+    "size": "Small",
+    "weight": "30-40 g",
+    "life_span": "7-15 Years",
+    "diet": "Pelleted bird food (70%), fresh leafy greens, small seeds, and millet treats.",
+    "feeding_frequency": "Continuous clean access in bowl daily",
+    "exercise": "Moderate (daily flight time in secure bird-safe room)",
+    "grooming": "Low (provide shallow water bath bowl daily for feather bathing)",
+    "vaccination": "Polyomavirus vaccine (where recommended by avian vet)",
+    "common_health_conditions": [
+      "Psittacosis (Avian Chlamydiosis)",
+      "Scaly Face Mites (Knemidokoptes)",
+      "Goiter (Iodine Deficiency)",
+      "Fatty Liver Disease"
+    ],
+    "zoonotic_disease_risks": [
+      "Psittacosis / Parrot Fever (Chlamydia psittaci - respiratory transmission to humans)",
+      "Avian Tuberculosis (Mycobacterium avium)",
+      "Allergic Alveolitis (Bird Fancier's Lung)"
+    ],
+    "care": "Never keep in solitary confinement without interaction. Clean cage tray lined with paper daily to prevent fungal spore inhalation. Avoid exposure to teflon non-stick pan fumes.",
+    "image_url": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Cockatiel",
+    "species": "Bird",
+    "group": "Cockatoo Family",
+    "family": "Cacatuidae",
+    "origin": "Australia",
+    "history": "Discovered in 1792 in Australia, famous for expressive head crest indicating mood.",
+    "temperament": "Affectionate, Whistling, Gentle, Social, Curious",
+    "size": "Small to Medium",
+    "weight": "75-110 g",
+    "life_span": "15-25 Years",
+    "diet": "Formulated avian pellets, chopped dark leafy vegetables, sprouted seeds, and calcium cuttlebone.",
+    "feeding_frequency": "Daily fresh bowl replacement",
+    "exercise": "High (at least 2 hours out-of-cage supervised room flight)",
+    "grooming": "Moderate (feather dust wiping, shallow water mister)",
+    "vaccination": "Annual avian veterinary wellness examination",
+    "common_health_conditions": [
+      "Chronic Egg Laying & Egg Binding in Females",
+      "Feather Plucking / Stress",
+      "Heavy Metal Poisoning (Zinc/Lead)",
+      "Aspergillosis Fungal Respiratory Infection"
+    ],
+    "zoonotic_disease_risks": [
+      "Psittacosis / Parrot Fever",
+      "Cryptococcosis",
+      "Salmonellosis"
+    ],
+    "care": "Provide nightlights near cage to prevent night fright injuries. Ensure cuttlebone for beak conditioning and calcium.",
+    "image_url": "https://images.unsplash.com/photo-1549608276-5786777e6587?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "African Grey",
+    "species": "Bird",
+    "group": "Parrot",
+    "family": "Psittacidae",
+    "origin": "Central Africa",
+    "history": "Renowned for extraordinary cognitive intelligence and speech mimicry comparable to a 5-year-old human child.",
+    "temperament": "Highly Intelligent, Sensitive, Vocal, Loyal, Complex",
+    "size": "Medium",
+    "weight": "400-550 g",
+    "life_span": "40-60 Years",
+    "diet": "High-quality organic pellets, fresh cooked legumes, sweet potatoes, palm fruit, and calcium supplements.",
+    "feeding_frequency": "2 meals per day (morning fresh chop, afternoon pellets)",
+    "exercise": "High (3-4 hours daily interactive foraging and flying)",
+    "grooming": "Moderate (misting spray baths 3 times weekly)",
+    "vaccination": "Polyomavirus vaccine",
+    "common_health_conditions": [
+      "Hypocalcemia (Low Calcium Seizures)",
+      "Feather Plucking & Self-Mutilation",
+      "Psittacine Beak and Feather Disease (PBFD)",
+      "Atherosclerosis"
+    ],
+    "zoonotic_disease_risks": [
+      "Psittacosis (Parrot Fever)",
+      "Avian Influenza",
+      "Histoplasmosis"
+    ],
+    "care": "Requires constant cognitive puzzle challenges. Requires high calcium intake. Needs strict protection from toxic household fumes.",
+    "image_url": "https://images.unsplash.com/photo-1612024782955-495e324c9cbc?auto=format&fit=crop&q=80&w=600"
+  },
+  {
+    "breed_name": "Lovebird",
+    "species": "Bird",
+    "group": "Small Parrot",
+    "family": "Psittaculidae",
+    "origin": "Africa & Madagascar",
+    "history": "Named for the strong lifelong monogamous pair bonds they form with partners.",
+    "temperament": "Bold, Inquisitive, Feisty, Affectionate, Chattering",
+    "size": "Small",
+    "weight": "40-60 g",
+    "life_span": "10-15 Years",
+    "diet": "High-grade small bird pellets, fresh broccoli, carrots, and limited seeds.",
+    "feeding_frequency": "Daily fresh bowl replacement",
+    "exercise": "Moderate (supervised room flight and shredding toys)",
+    "grooming": "Low (provide bird bath water dish)",
+    "vaccination": "Avian vet wellness checkup",
+    "common_health_conditions": [
+      "Polyomavirus",
+      "PBFD",
+      "Self-mutilation disorder",
+      "Chlamydiosis"
+    ],
+    "zoonotic_disease_risks": [
+      "Psittacosis",
+      "Salmonellosis"
+    ],
+    "care": "Provide plenty of safe wood and paper shredding toys. Keep in pairs or spend extensive individual time daily.",
+    "image_url": "https://images.unsplash.com/photo-1520808663317-647b476a81b9?auto=format&fit=crop&q=80&w=600"
+  }
+]

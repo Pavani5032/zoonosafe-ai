@@ -1,0 +1,181 @@
+[
+  {
+    "id": "rabies",
+    "name": "Rabies",
+    "affected_animals": ["Dogs", "Cats", "Bats", "Raccoons", "Foxes", "Humans"],
+    "cause": "Rabies Lyssavirus (Neurotropic RNA Virus)",
+    "transmission": "Transmitted primarily through saliva of infected animals via bite wounds, scratches, or contact with broken skin.",
+    "symptoms": [
+      "Behavioral changes (unexplained aggression or unusual timidness)",
+      "Excessive salivation and foaming at the mouth",
+      "Hydrophobia (difficulty swallowing and fear of water)",
+      "Progressive paralysis and seizures",
+      "Death within 7-10 days of clinical onset"
+    ],
+    "risk_factors": [
+      "Unvaccinated pets",
+      "Contact with stray or wild animals",
+      "Outdoor free-roaming habits"
+    ],
+    "prevention": [
+      "Mandatory annual or triennial rabies vaccination for dogs and cats",
+      "Avoid handling unknown, stray, or wild animals",
+      "Report suspected rabid animal sightings to public health officials"
+    ],
+    "treatment": "100% fatal once clinical symptoms manifest. Post-Exposure Prophylaxis (PEP) human rabies vaccine and immunoglobulin must be administered immediately after any exposure.",
+    "zoonotic_significance": "HIGH RISK: Almost 100% fatal viral encephalitis in humans transmitted by animal bites.",
+    "when_to_see_vet": "IMMEDIATELY after any bite from an unknown animal or if a pet exhibits sudden unexplained behavioral changes or excessive salivation."
+  },
+  {
+    "id": "ringworm",
+    "name": "Ringworm (Dermatophytosis)",
+    "affected_animals": ["Cats", "Dogs", "Rabbits", "Guinea Pigs", "Humans"],
+    "cause": "Fungal infection (Microsporum canis, Trichophyton mentagrophytes)",
+    "transmission": "Direct contact with infected animal skin, fur, or contaminated bedding, grooming tools, and furniture.",
+    "symptoms": [
+      "Circular, red, scaly patches of skin",
+      "Brittle fur and localized hair loss (alopecia)",
+      "Crusty lesions or darkened skin patches",
+      "Itching (mild to moderate)"
+    ],
+    "risk_factors": [
+      "Kittens and puppies with immature immune systems",
+      "Shelter or multi-pet environments",
+      "Humid environments"
+    ],
+    "prevention": [
+      "Disinfect pet grooming brushes, bedding, and carpet regularly",
+      "Isolate newly introduced pets until health checked",
+      "Wash hands thoroughly after petting animals with skin lesions"
+    ],
+    "treatment": "Topical antifungal shampoos/ointments and oral systemic antifungal medications prescribed by a veterinarian.",
+    "zoonotic_significance": "MODERATE RISK: Spreads easily from cats/dogs to humans, causing red circular skin rashes.",
+    "when_to_see_vet": "When circular bald spots, scaly patches, or crusty skin lesions appear on pets."
+  },
+  {
+    "id": "leptospirosis",
+    "name": "Leptospirosis",
+    "affected_animals": ["Dogs", "Rats", "Cattle", "Wildlife", "Humans"],
+    "cause": "Leptospira interrogans spiral bacteria",
+    "transmission": "Exposure to soil or water contaminated with infected animal urine (stagnant puddles, lakes, rodent urine).",
+    "symptoms": [
+      "High fever, shivering, and muscle tenderness",
+      "Severe lethargy and refusal to eat",
+      "Jaundice (yellowing of eyes and gums)",
+      "Vomiting, diarrhea, and dark bloody urine",
+      "Acute kidney failure and liver failure"
+    ],
+    "risk_factors": [
+      "Dogs swimming in stagnant water, lakes, or flooded areas",
+      "Contact with wild rodents or farm livestock",
+      "Heavy rainfall and flooded environments"
+    ],
+    "prevention": [
+      "Annual Leptospirosis vaccine for dogs",
+      "Prevent pets from drinking stagnant puddle or pond water",
+      "Control rodent infestations around household food supplies"
+    ],
+    "treatment": "Early administration of veterinary antibiotic therapy (Doxycycline/Penicillin) alongside intravenous fluids and supportive hospitalization.",
+    "zoonotic_significance": "HIGH RISK: Bacterial infection causing Weil's disease (kidney and liver failure) in humans.",
+    "when_to_see_vet": "Seek immediate veterinary attention if a dog develops fever, jaundice, or dark urine after drinking outdoor water."
+  },
+  {
+    "id": "toxoplasmosis",
+    "name": "Toxoplasmosis",
+    "affected_animals": ["Cats (definitive host)", "Birds", "Rodents", "Humans"],
+    "cause": "Toxoplasma gondii intracellular parasite",
+    "transmission": "Ingestion of infectious oocysts shed in cat litter/feces, consuming undercooked meat, or handling contaminated garden soil.",
+    "symptoms": [
+      "Most adult cats show NO clinical symptoms while shedding oocysts",
+      "In immunocompromised pets: fever, lethargy, pneumonia, eye inflammation (uveitis), and tremors"
+    ],
+    "risk_factors": [
+      "Cats hunting wild rodents or birds outdoors",
+      "Feeding pets raw or undercooked meat",
+      "Handling cat litter boxes without gloves"
+    ],
+    "prevention": [
+      "Clean litter boxes daily (oocysts require 1-5 days to become infectious)",
+      "Pregnant women should NOT scoop cat litter boxes",
+      "Keep cats strictly indoors and feed only cooked or commercially processed pet foods",
+      "Wash hands thoroughly after gardening or touching soil"
+    ],
+    "treatment": "Clindamycin antibiotic therapy prescribed by a veterinarian if clinical symptoms occur.",
+    "zoonotic_significance": "HIGH RISK FOR PREGNANT WOMEN: Can cause severe congenital birth defects or miscarriages.",
+    "when_to_see_vet": "If cat exhibits persistent fever, respiratory distress, or neurological tremors."
+  },
+  {
+    "id": "salmonellosis",
+    "name": "Salmonellosis",
+    "affected_animals": ["Reptiles", "Birds", "Dogs", "Cats", "Humans"],
+    "cause": "Salmonella enterica bacteria",
+    "transmission": "Handling raw pet food, raw poultry/meat, reptile skin/feces, or contaminated pet treats.",
+    "symptoms": [
+      "Acute watery or bloody diarrhea",
+      "Vomiting, fever, and stomach cramps",
+      "Dehydration and lethargy"
+    ],
+    "risk_factors": [
+      "Raw pet food diets",
+      "Contact with pet turtles, lizards, or backyard poultry",
+      "Improper hand hygiene"
+    ],
+    "prevention": [
+      "Wash hands thoroughly with soap after handling raw pet treats, reptiles, or cleaning cages",
+      "Avoid feeding unpasteurized or raw meat diets to pets",
+      "Disinfect kitchen counters after preparing pet meals"
+    ],
+    "treatment": "Supportive fluid therapy, electrolyte rehydration, and antibiotics in severe cases.",
+    "zoonotic_significance": "MODERATE TO HIGH RISK: Causes severe gastroenteritis and food poisoning in humans.",
+    "when_to_see_vet": "When pet suffers from persistent bloody diarrhea, fever, or severe dehydration."
+  },
+  {
+    "id": "brucellosis",
+    "name": "Canine Brucellosis",
+    "affected_animals": ["Dogs", "Humans"],
+    "cause": "Brucella canis bacteria",
+    "transmission": "Contact with infected reproductive fluids, aborted fetuses, urine, or blood.",
+    "symptoms": [
+      "Infertility and spontaneous abortions in pregnant females",
+      "Scrotal swelling and testicular inflammation in males",
+      "Chronic back pain (Discospondylitis) and lethargy"
+    ],
+    "risk_factors": [
+      "Breeding dogs without prior blood screening",
+      "Contact with infected kennel animals"
+    ],
+    "prevention": [
+      "Screen breeding dogs with blood serology before mating",
+      "Neuter/spay pet dogs",
+      "Practice hygiene when handling reproductive fluids"
+    ],
+    "treatment": "Long-term combination antibiotic therapy; spaying/neutering is strongly recommended.",
+    "zoonotic_significance": "MODERATE RISK: Causes recurrent undulant fever, joint pain, and fatigue in humans.",
+    "when_to_see_vet": "If breeding dogs suffer unexplained reproductive failure or severe spinal back pain."
+  },
+  {
+    "id": "avian_influenza",
+    "name": "Avian Influenza (Bird Flu)",
+    "affected_animals": ["Wild Waterfowl", "Pet Birds", "Poultry", "Cats", "Humans"],
+    "cause": "Influenza A virus (H5N1, H7N9 strains)",
+    "transmission": "Inhalation or direct contact with nasal secretions, saliva, or droppings of infected wild birds.",
+    "symptoms": [
+      "Sudden death without prior warning",
+      "Swelling of the head, wattles, and comb",
+      "Nasal discharge, coughing, and sneezing",
+      "Greenish watery diarrhea and severe lack of coordination"
+    ],
+    "risk_factors": [
+      "Pet birds kept outdoors near wild migratory waterfowl",
+      "Feeding cats raw wild poultry"
+    ],
+    "prevention": [
+      "Keep pet birds in secure indoor aviaries away from wild waterfowl",
+      "Wash hands and change shoes before entering pet bird rooms",
+      "Avoid feeding raw poultry to household pets"
+    ],
+    "treatment": "Strict quarantine and supportive care under direction of avian veterinary and state health authorities.",
+    "zoonotic_significance": "HIGH RISK: Potential pandemic strain causing severe respiratory distress and pneumonia in humans.",
+    "when_to_see_vet": "Seek immediate avian vet alert if pet birds develop sudden respiratory distress or high mortality."
+  }
+]
