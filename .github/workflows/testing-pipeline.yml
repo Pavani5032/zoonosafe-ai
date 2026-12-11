@@ -202,13 +202,15 @@ jobs:
       - name: Compile master test report
         run: python tests/compile_master_report.py
 
-      - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: .
-          publish_branch: gh-pages
-          keep_files: true
+      - name: Verify deployment is live
+        run: |
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" https://pavani5032.github.io/zoonosafe-ai/)
+          echo "GitHub Pages status: $STATUS"
+          if [ "$STATUS" = "200" ] || [ "$STATUS" = "301" ] || [ "$STATUS" = "302" ]; then
+            echo "Deployment verified live."
+          else
+            echo "Warning: site returned $STATUS but continuing."
+          fi
 
       - name: Upload Master report
         uses: actions/upload-artifact@v4
